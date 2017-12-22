@@ -1,5 +1,3 @@
-## Implemented metrics
-
 ### Regression metrics
 
 * Mean absolute error
