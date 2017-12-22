@@ -1,3 +1,5 @@
+List: https://www.kaggle.com/wiki/Metrics/history/50647 <br/>
+
 ### Regression metrics
 
 * Mean absolute error
