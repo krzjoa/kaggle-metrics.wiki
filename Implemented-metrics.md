@@ -1,4 +1,5 @@
 List: https://www.kaggle.com/wiki/Metrics/history/50647 <br/>
+https://github.com/fxia22/ebola-1/blob/master/SharedData/Kaggle-Setup.md
 
 ### Regression metrics
 
